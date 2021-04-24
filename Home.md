@@ -7,3 +7,5 @@ Contents:
 * [2. Installing](https://github.com/Atlas-OS/Atlas/wiki/2.-Installing)
   * [2.1. Rufus](https://github.com/Atlas-OS/Atlas/wiki/2.-Installing#31-rufus)
   * [2.2. Ventoy](https://github.com/Atlas-OS/Atlas/wiki/2.-Installing#32-ventoy)
+* [3. Post Install](https://github.com/Atlas-OS/Atlas/wiki/3.-Post-Install)
+* [4. Post Install](https://github.com/Atlas-OS/Atlas/wiki/4.-Software)
