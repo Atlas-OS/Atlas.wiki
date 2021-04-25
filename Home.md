@@ -5,8 +5,8 @@ Contents:
   * [1.1. What is the Atlas Project?](https://github.com/Atlas-OS/Atlas/wiki/1.-FAQ#11-what-is-the-atlas-project)
   * [1.2. How do I install AtlasOS?](https://github.com/Atlas-OS/Atlas/wiki/1.-FAQ#12-how-do-i-install-atlas-os)
   * [1.3. What's removed from AtlasOS?](https://github.com/Atlas-OS/Atlas/wiki/1.-FAQ#13-whats-removed-in-atlas-os)
-  * [1.4. How do I check if my storage is GPT?]()
-  * [1.5. ?]
+  * [1.4. How do I check if my storage is GPT?](https://github.com/Atlas-OS/Atlas/wiki/1.-FAQ#14-how-do-i-check-if-my-storage-is-gpt)
+  * [1.5. How do I convert my drive to GPT?](https://github.com/Atlas-OS/Atlas/wiki/1.-FAQ#15-how-do-i-convert-my-drive-to-gpt)
 * [2. Installing](https://github.com/Atlas-OS/Atlas/wiki/2.-Installing)
   * [2.1. Rufus](https://github.com/Atlas-OS/Atlas/wiki/2.-Installing#31-rufus)
   * [2.2. Ventoy](https://github.com/Atlas-OS/Atlas/wiki/2.-Installing#32-ventoy)
