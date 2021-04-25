@@ -1,4 +1,4 @@
-Welcome to the Atlas wiki!
+Welcome to Atlas' Wiki page, here is guides and some FAQ which you can follow.
 
 Contents:
 * [1. FAQ](https://github.com/Atlas-OS/Atlas/wiki/1.-FAQ)
