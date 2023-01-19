@@ -1,1 +1,1 @@
-Welcome to Atlas' Wiki page! Please check the sidebar for navigation.
+Welcome to Atlas' Wiki page! Please check the sidebar to navigate.
