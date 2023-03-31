@@ -1,1 +1,0 @@
-Welcome to Atlas' Wiki page! Please check the sidebar to navigate.
